@@ -2,7 +2,7 @@
 
 ## Crack by V.R. Team. Unlocked version of FL Studio 26.1; no key entry or registration required — it is activated immediately upon installation. To verify the activation, go to the "Help" tab and select "About..."
 
-<a href="https://www.mediafire.com/file/1x2qkkt5mgjvxfy/FL.Studio.v26.1.0.5530.zip/file"> Download FL Studio here (password: flstudio) </a>
+<a href="https://mega.nz/file/f4QW1biI#AdsRU_MIRwFbOtx5xnrzXh1pLsXAeCcz_X-4TlM7Mj0"> Download FL Studio here (password: flstudio) </a>
 
 <img width="819" height="781" alt="image" src="https://github.com/user-attachments/assets/c5e5957d-ee7b-4026-a212-69b4cea93699" />
 
